@@ -8,7 +8,6 @@ Welcome to the dl-image-enhance wiki!
 We prepare a set of scripts to reproduce the results of **local xpro** effect in the paper [1]. Please sequentially execute the following scripts.
 
 * ${DL_IMAGE_ENHANCE_ROOT}/data/uniform_set_100_xpro/**get_uniform_set_100**.sh. 
-
 Obtain the original images and ground truth of enhanced images as well as their segmentations from Graphcut [2].
 
 * ${DL_IMAGE_ENHANCE_ROOT}/data/uniform_set_100_xpro/context/**get_context_data**.sh. 
