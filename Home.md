@@ -4,7 +4,7 @@ Welcome to the dl-image-enhance wiki!
 # Introduction
 
 
-# Local Xpro Demo
+# Demo: Local Xpro 
 We prepare a set of scripts to reproduce the results of **local xpro** effect in the paper [1]. Please sequentially execute the following scripts.
 
 * ${DL_IMAGE_ENHANCE_ROOT}/data/uniform_set_100_xpro/**get_uniform_set_100**.sh. 
