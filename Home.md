@@ -24,7 +24,10 @@ Prepare training data batches for neural network training.
 
 * ${CUDA_CONVNET_PLUS_ROOT}/py/**script_train_uniform_set_100_xpro**.sh.
 
-Train a neural network for regressing the color transform.
+Train a neural network for regressing the color transform. The checkpoint files will be saved at **${DL_IMAGE_ENHANCE_ROOT}/data/uniform_set_100_xpro/convnet_checkpoints**.
+
+* ${CUDA_CONVNET_PLUS_ROOT}/py/**script_summarize_uniform_set_100_xpro**.sh.
+Summarize the training iterations. This step creates a summary folder in the same directory as the checkpoint folder.
 
 * ${DL_IMAGE_ENHANCE_ROOT}/data/py/**script_enhance_images_uniform_set_100_xpro**.sh. 
 
