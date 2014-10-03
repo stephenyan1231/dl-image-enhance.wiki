@@ -2,7 +2,10 @@ Welcome to the dl-image-enhance wiki!
 
 
 # Introduction
+_dl-image-enhance_project implements algorithms described in [1]. It should be used along with another project _cuda_convnet_plus_ to reproduce the experimental results reported in [1].
 
+# Setup
+* Adapt **${DL_IMAGE_ENHANCE_ROOT/setup.sh.example** and rename it to **setup.sh**. Run the script **". setup.sh"** to set up the environment.
 
 # Demo: Local Xpro 
 We prepare a set of scripts to reproduce the results of **local xpro** effect in the paper [1]. Please sequentially execute the following scripts.
@@ -18,6 +21,8 @@ Obtain semantic maps as well as pre-computed integral images.
 * ${DL_IMAGE_ENHANCE_ROOT}/data/py/**script_prepare_train_batches_uniform_set_100_xpro**.sh. 
 
 Prepare training data batches for neural network training.
+
+* ${CUDA_CONVNET_PLUS_ROOT}/py/**script_train_uniform_set_100_xpro**.sh.
 
 * ${DL_IMAGE_ENHANCE_ROOT}/data/py/**script_enhance_images_uniform_set_100_xpro**.sh. 
 
