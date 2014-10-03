@@ -32,6 +32,7 @@ Summarize the training iterations. This step creates a summary folder in the sam
 
 * ${DL_IMAGE_ENHANCE_ROOT}/data/py/**script_enhance_images_uniform_set_100_xpro**.sh. 
 
+Adapt the script to specify the right training checkpoint to use. 
 After training, use the neural network to enhance testing images. The unit of enhancement is super-pixel.
 
 
