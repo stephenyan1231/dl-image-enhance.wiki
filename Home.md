@@ -34,7 +34,7 @@ Summarize the training iterations. This step creates a summary folder in the sam
 
 Adapt the script to specify the right training checkpoint to use. 
 After training, use the neural network to enhance testing images. The unit of enhancement is super-pixel.
-
+The enhanced testing images will be saved in the sub-folder **superpixel** of training checkpoint folder.
 
 # References
 1. Automatic Photo Adjustment Using Deep Learning
