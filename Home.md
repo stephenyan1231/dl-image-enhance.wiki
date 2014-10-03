@@ -24,6 +24,8 @@ Prepare training data batches for neural network training.
 
 * ${CUDA_CONVNET_PLUS_ROOT}/py/**script_train_uniform_set_100_xpro**.sh.
 
+Train a neural network for regressing the color transform.
+
 * ${DL_IMAGE_ENHANCE_ROOT}/data/py/**script_enhance_images_uniform_set_100_xpro**.sh. 
 
 After training, use the neural network to enhance testing images. The unit of enhancement is super-pixel.
