@@ -8,7 +8,7 @@ _dl-image-enhance_project implements algorithms described in [1]. It should be u
 * Adapt **${DL_IMAGE_ENHANCE_ROOT/setup.sh.example** and rename it to **setup.sh**. Run the script **". setup.sh"** to set up the environment.
 
 # Demo: Local Xpro 
-We prepare a set of scripts to reproduce the results of **local xpro** effect in the paper [1]. Please sequentially execute the following scripts.
+We prepare scripts to reproduce the results of **local xpro** effect in the paper [1]. Please sequentially execute the following scripts.
 
 * ${DL_IMAGE_ENHANCE_ROOT}/py/**script_prepare_train_batches_uniform_set_xpro.sh**.sh. 
 
