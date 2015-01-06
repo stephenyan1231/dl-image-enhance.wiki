@@ -20,5 +20,6 @@ Use a pre-trained neural network to enhance testing images. The unit of enhancem
 The enhanced testing images will be saved in training checkpoint summary folder  **${DL_IMAGE_ENHANCE_ROOT}/data/uniform_set_foregroundpopout/convnet_checkpoints/ConvNet__2015-01-06_14.23.40zyan3-server2_summary/superpixel**
 
 # References
-1. Automatic Photo Adjustment Using Deep Learning
-2. FELZENSZWALB, P. F., AND HUTTENLOCHER, D. P. 2004. Efficient graph-based image segmentation. Int. J. Comput. Vision 59, 2 (Sept.), 167–181
+1.  Zhicheng Yan, Hao Zhang, Baoyuan Wang, Sylvain Paris, Yizhou Yu. Automatic Photo Adjustment Using Deep Learning. Referred to ACM Transactions on Graphics (TOG) by Siggraph Asia 2014, under review 
+
+2. FELZENSZWALB, P. F., AND HUTTENLOCHER, D. P. Efficient graph-based image segmentation. Int. J. Comput. Vision 59, 2 (Sept.), 167–181, 2014
