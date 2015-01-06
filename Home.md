@@ -17,8 +17,7 @@ Prepare training data batches for neural network training.
 * ${DL_IMAGE_ENHANCE_ROOT}/py/**script_enhance_images_uniform_set_xpro**.sh.
 
 Use a pre-trained neural network to enhance testing images. The unit of enhancement is super-pixel.
-The enhanced testing images will be saved in training checkpoint summary folder 
-** ${DL_IMAGE_ENHANCE_ROOT}/data/uniform_set_foregroundpopout/convnet_checkpoints/ConvNet__2015-01-06_14.23.40zyan3-server2_summary/superpixel**
+The enhanced testing images will be saved in training checkpoint summary folder  **${DL_IMAGE_ENHANCE_ROOT}/data/uniform_set_foregroundpopout/convnet_checkpoints/ConvNet__2015-01-06_14.23.40zyan3-server2_summary/superpixel**
 
 # References
 1. Automatic Photo Adjustment Using Deep Learning
