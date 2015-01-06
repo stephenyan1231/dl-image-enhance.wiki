@@ -20,14 +20,14 @@ Use a pre-trained neural network to enhance testing images. The unit of enhancem
 The enhanced testing images will be saved in training checkpoint summary folder  **${DL_IMAGE_ENHANCE_ROOT}/data/uniform_set_foregroundpopout/convnet_checkpoints/ConvNet__2015-01-06_14.23.40zyan3-server2_summary/superpixel**
 
 # Demo: Local Xpro 
-Please sequentially execute the following scripts for reproducing results of **Local Xpro** effect.
+Please sequentially execute the following scripts to reproduce results of **Local Xpro** effect.
 
 * ${DL_IMAGE_ENHANCE_ROOT}/py/**script_prepare_train_batches_uniform_set_xpro.sh**.sh. 
 * ${DL_IMAGE_ENHANCE_ROOT}/py/**script_enhance_images_uniform_set_xpro**.sh.
 The enhanced testing images will be saved in training checkpoint summary folder  **${DL_IMAGE_ENHANCE_ROOT}/data/uniform_set_xpro/convnet_checkpoints/ConvNet__2015-01-06_14.45.07zyan3-server2_summary/superpixel**
 
 # Demo: Watercolor 
-Please sequentially execute the following scripts for reproducing results of **Watercolor** effect.
+Please sequentially execute the following scripts to reproduce results of **Watercolor** effect.
 
 * ${DL_IMAGE_ENHANCE_ROOT}/py/**script_prepare_train_batches_uniform_set_watercolor.sh**.sh. 
 * ${DL_IMAGE_ENHANCE_ROOT}/py/**script_enhance_images_uniform_set_watercolor**.sh.
