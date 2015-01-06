@@ -7,7 +7,7 @@ dl-image-enhance project implements algorithms described in [1].
 It should be used along with another project **[cuda_convnet_plus](https://github.com/stephenyan1984/cuda_convnet_plus)** to reproduce the experimental results reported in [1].
 
 # Setup
-* Adapt*${DL_IMAGE_ENHANCE_ROOT/setup.sh.example and rename it to setup.sh. Run the script ". setup.sh" to set up the environment.
+* Adapt ${DL_IMAGE_ENHANCE_ROOT/setup.sh.example and rename it to setup.sh. Run the script ". setup.sh" to set up the environment.
 
 # Demo: Foreground Pop-out 
 We prepare scripts to reproduce the results of Foreground Pop-out effect in the paper [1]. Please sequentially execute the following scripts.
