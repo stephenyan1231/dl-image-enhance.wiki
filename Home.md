@@ -7,17 +7,24 @@ _dl-image-enhance_project implements algorithms described in [1]. It should be u
 # Setup
 * Adapt **${DL_IMAGE_ENHANCE_ROOT/setup.sh.example** and rename it to **setup.sh**. Run the script **". setup.sh"** to set up the environment.
 
+# Demo: Foreground Pop-out 
+We prepare scripts to reproduce the results of *Foreground Pop-out** effect in the paper [1]. Please sequentially execute the following scripts.
+
+* ${DL_IMAGE_ENHANCE_ROOT}/py/**script_prepare_train_batches_uniform_set_foregroundpopout.sh**.sh. 
+
+Prepare training data batches for neural network training.
+
+* ${DL_IMAGE_ENHANCE_ROOT}/py/**script_enhance_images_uniform_set_foregroundpopout**.sh.
+
+Use a pre-trained neural network to enhance testing images. The unit of enhancement is super-pixel.
+The enhanced testing images will be saved in training checkpoint summary folder  **${DL_IMAGE_ENHANCE_ROOT}/data/uniform_set_foregroundpopout/convnet_checkpoints/ConvNet__2015-01-06_14.23.40zyan3-server2_summary/superpixel**
+
 # Demo: Local Xpro 
 We prepare scripts to reproduce the results of **local xpro** effect in the paper [1]. Please sequentially execute the following scripts.
 
 * ${DL_IMAGE_ENHANCE_ROOT}/py/**script_prepare_train_batches_uniform_set_xpro.sh**.sh. 
-
-Prepare training data batches for neural network training.
-
 * ${DL_IMAGE_ENHANCE_ROOT}/py/**script_enhance_images_uniform_set_xpro**.sh.
-
-Use a pre-trained neural network to enhance testing images. The unit of enhancement is super-pixel.
-The enhanced testing images will be saved in training checkpoint summary folder  **${DL_IMAGE_ENHANCE_ROOT}/data/uniform_set_foregroundpopout/convnet_checkpoints/ConvNet__2015-01-06_14.23.40zyan3-server2_summary/superpixel**
+The enhanced testing images will be saved in training checkpoint summary folder  **${DL_IMAGE_ENHANCE_ROOT}/data/uniform_set_xpro/convnet_checkpoints/ConvNet__2015-01-06_14.45.07zyan3-server2_summary/superpixel**
 
 # References
 1.  Zhicheng Yan, Hao Zhang, Baoyuan Wang, Sylvain Paris, Yizhou Yu. Automatic Photo Adjustment Using Deep Learning. Referred to ACM Transactions on Graphics (TOG) by Siggraph Asia 2014, under review 
