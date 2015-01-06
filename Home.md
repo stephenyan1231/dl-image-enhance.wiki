@@ -2,7 +2,7 @@ Welcome to the dl-image-enhance wiki!
 
 
 # Introduction
-**dl-image-enhance** project implements algorithms described in [1]. It should be used along with another project _cuda_convnet_plus_ to reproduce the experimental results reported in [1].
+dl-image-enhance project implements algorithms described in [1]. It should be used along with another project _cuda_convnet_plus_ to reproduce the experimental results reported in [1].
 
 # Setup
 * Adapt **${DL_IMAGE_ENHANCE_ROOT/setup.sh.example** and rename it to **setup.sh**. Run the script **". setup.sh"** to set up the environment.
