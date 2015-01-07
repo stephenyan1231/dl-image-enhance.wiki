@@ -42,5 +42,3 @@ The enhanced testing images will be saved in training checkpoint summary folder 
 
 # References
 1.  Zhicheng Yan, Hao Zhang, Baoyuan Wang, Sylvain Paris, Yizhou Yu. Automatic Photo Adjustment Using Deep Learning. Referred to ACM Transactions on Graphics (TOG) by Siggraph Asia 2014, under review 
-
-2. FELZENSZWALB, P. F., AND HUTTENLOCHER, D. P. Efficient graph-based image segmentation. Int. J. Comput. Vision 59, 2 (Sept.), 167–181, 2014
