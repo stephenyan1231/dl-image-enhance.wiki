@@ -41,4 +41,4 @@ Please sequentially execute the following scripts to reproduce results of Waterc
 The enhanced testing images will be saved in training checkpoint summary folder  ${DL_IMAGE_ENHANCE_ROOT}/data/uniform_set_watercolor/convnet_checkpoints/ConvNet__2015-01-06_14.45.52zyan3-server2_summary/superpixel
 
 # References
-1.  Zhicheng Yan, Hao Zhang, Baoyuan Wang, Sylvain Paris, Yizhou Yu. Automatic Photo Adjustment Using Deep Learning. Referred to ACM Transactions on Graphics (TOG) by Siggraph Asia 2014, under review 
+1.  Zhicheng Yan, Hao Zhang, Baoyuan Wang, Sylvain Paris, Yizhou Yu. Automatic Photo Adjustment Using Deep Neural Networks. ACM Transactions on Graphics (TOG), 2015
