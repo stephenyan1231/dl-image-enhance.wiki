@@ -12,7 +12,14 @@ It should be used along with another project **[cuda_convnet_plus](https://githu
 
 # Local effect dataset
 There are local effect datasets, namely Foreground Pop-out, Local Xpro and Watercolor.
+
 Original images path : dl-image-enhance/data/uniform_set/uniform_set_autotone_tif
+
+Foreground Pop-out images path: data/uniform_set_foregroundpopout/uniform_set_foregroundpopout_tif
+
+Local Xpro images path: data/uniform_set_xpro/uniform_set_xpro_tif
+
+Watercolor images path: data/uniform_set_watercolor/uniform_set_watercolor_tif
 
 # Demo: Foreground Pop-out 
 We prepare scripts to reproduce the results of Foreground Pop-out effect in the paper [1]. Please sequentially execute the following scripts.
