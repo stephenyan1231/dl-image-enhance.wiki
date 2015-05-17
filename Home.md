@@ -11,7 +11,7 @@ It should be used along with another project **[cuda_convnet_plus](https://githu
 * Rename it to setup.sh. Run the script ". setup.sh" to set up the environment.
 
 # Local effect dataset
-There are local effect datasets, namely Foreground Pop-out, Local Xpro and Watercolor.
+There are three local effect datasets, namely Foreground Pop-out, Local Xpro and Watercolor.
 
 Original images path : dl-image-enhance/data/uniform_set/uniform_set_autotone_tif
 
